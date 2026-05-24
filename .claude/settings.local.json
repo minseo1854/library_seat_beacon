@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Rename-Item \"c:\\\\flutter_application_library\\\\assets\\\\images\\\\gnu_logo.png.png\" \"gnu_logo.png\")"
+    ]
+  }
+}
